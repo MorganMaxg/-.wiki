@@ -19,3 +19,5 @@ REVIEW:
 3)synchronized关键词可用于修饰static方法;
 
 4)synchronized还可以这么用:synchronized(MyDemo.class)以此来获取Class锁,Class锁对所有该Class的实例都有效果;
+
+2.关于中年危机的讨论，我觉得说的比较正确的一点是:"作为一个技术人员,你能解决多少并发,多少吞吐量的数据";我觉得我自己可以往这方面专项突破一下.
