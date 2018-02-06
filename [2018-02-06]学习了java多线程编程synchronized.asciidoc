@@ -1,0 +1,21 @@
+2018-02-06
+
+天气:晴
+
+今天看书的内容:
+
+1.看了<java多线程编程核心技术>中关于synchronized关键词的几页内容.
+
+2.看了csdn上关于职业生涯 - 中年危机 的一些讨论.
+
+REVIEW:
+
+1.关于synchronized关键词总结为以下几点:
+
+1)synchronized(对象)时,是get了对象锁,一个对象只有一个对象锁;
+
+2)synchronized(String类型常量)不推荐这种写法,会造成并发死锁;
+
+3)synchronized关键词可用于修饰static方法;
+
+4)synchronized还可以这么用:synchronized(MyDemo.class)以此来获取Class锁,Class锁对所有该Class的实例都有效果;
